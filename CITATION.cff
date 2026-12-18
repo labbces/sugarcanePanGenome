@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the MSc dissertation and specify the revision of the teaching workflow used."
+title: "Sugarcane pangenome teaching workflow"
+type: software
+authors:
+  - family-names: Nascimento
+    given-names: Gustavo Carvalho do
